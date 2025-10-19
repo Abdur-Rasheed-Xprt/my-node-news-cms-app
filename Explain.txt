@@ -1,0 +1,103 @@
+this is my NEWS-CMS Project developed by completed today 10/17/2025
+the directory structure is like that:
+NEWS-CMS
+   CONTROLLERS 
+                articleController
+                authController
+                categoryController
+                commentController
+                siteController
+                userController
+
+   MIDDLEWARE 
+                isAdmin
+                isLoggedin
+                loadCommonData
+                multer
+                validation
+   MODELS 
+                Category 
+                Comment 
+                News 
+                Setting 
+                User 
+   PUBLIC
+                css, fonts, images, js uploads 
+   UTILS 
+                error-message
+                paginate
+
+   ROUTES  
+               admin 
+               frontend  
+   VIEWS 
+    ADMIN 
+     ARTICLES
+               create, index , update
+
+     CATEGORIES
+               create, index, update
+
+     COMMENTS
+               create, index, update 
+
+     USERS 
+               create, index, update 
+    PARTIALS 
+               loop, sidebar
+
+
+ ======================================================
+ ======================================================
+  CONTROLLERS:
+   contains the function means logic because logic is inside the functions 
+
+  MIDDLEWARE:
+   the condition which are required to allow access 
+
+  MODELS:
+   the database schemas 
+
+  PUBLIC:
+   contain static data 
+
+  ROUTER:
+   contain the flow of data , means changing tabs and urls
+
+  UTILS: 
+   contain common data
+
+  VIEWS:
+   contains the frontend data                    
+
+
+====================================================== 10/18/2025, saturday
+
+author is the function present in the siteController and would be called if the user click and route created
+like siteController.author 
+so the data will be passed to the frontend page .
+inside the author function we have taken selected/necessary data which we need
+we bring selected data through populare method .
+path: "category", select: "name slug" this means inside newsModels the category refers to Category 
+where you only bring name and slug from the category field .
+res.render("author", { paginatedNews, author, query: req.query });
+this means a new view of author.ejs show to the user which contains this data as variables.
+
+FINAL DATA FLOW:
+                newsModel ----> siteController --------> author/search/index etc .ejs
+
+NOW FROM WHERE DOES DATABASE GET THIS DATA?
+   so the dataBase take this data either directly through the mongosh powershell or from the backend.
+   the data collected from the form as POST and this data comes to the dataBase
+   And the frontend then get this data from the dataBase.   
+
+EXPLAINING COMMENTS:  --frontend view
+   the user click on single article where he open single.ejs
+   it renders single article along with data such as singleNews, and comments.
+   we have addComment function which saves comment to the article.
+   when the comment saves the page redirect to the same and we see the added comment.
+   we show the comments through singleArticle function  which contains the comments related to the article
+
+EXPLAINING COMMENTS:  --backend view 
+   this is about reading comments by admin and updating status
+   updateCommentStatus function update the status of comment.   

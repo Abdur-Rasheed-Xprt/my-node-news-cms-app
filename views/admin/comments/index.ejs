@@ -1,0 +1,349 @@
+<div id="admin-content">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-12">
+        <h1 class="admin-heading">
+          <i class="fa fa-comments"></i> Comments Management
+        </h1>
+      </div>
+      <div class="col-md-12">
+        <table class="content-table" style="background: white">
+          <!-- <thead>
+            <th>Article</th>
+            <th>Name</th>
+            <th>Comment</th>
+            <th>Status</th>
+            <th>Date</th>
+            <th>Actions</th>
+          </thead> -->
+          <!-- <tbody>
+            <tr>
+              <td class="id">Ipsum dolor sit amet</td>
+              <td>Rahul Sharma</td>
+              <td>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Possimus, eveniet!
+              </td>
+              <td>Approved</td>
+              <td>02-Nov-2025</td>
+              <td class="edit">
+                <select
+                  name="status"
+                  class="form-select form-select-sm d-inline-block w-auto"
+                >
+                  <option value="pending">Pending</option>
+                  <option value="approved" selected="">Approved</option>
+                  <option value="rejected">Rejected</option>
+                </select>
+              </td>
+            </tr>
+            <tr>
+              <td class="id">Ipsum dolor sit amet</td>
+              <td>Rahul Sharma</td>
+              <td>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Possimus, eveniet!
+              </td>
+              <td>Approved</td>
+              <td>02-Nov-2025</td>
+              <td class="edit">
+                <select
+                  name="status"
+                  class="form-select form-select-sm d-inline-block w-auto"
+                >
+                  <option value="pending">Pending</option>
+                  <option value="approved" selected="">Approved</option>
+                  <option value="rejected">Rejected</option>
+                </select>
+              </td>
+            </tr>
+            <tr>
+              <td class="id">Ipsum dolor sit amet</td>
+              <td>Rahul Sharma</td>
+              <td>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Possimus, eveniet!
+              </td>
+              <td>Approved</td>
+              <td>02-Nov-2025</td>
+              <td class="edit">
+                <select
+                  name="status"
+                  class="form-select form-select-sm d-inline-block w-auto"
+                >
+                  <option value="pending">Pending</option>
+                  <option value="approved" selected="">Approved</option>
+                  <option value="rejected">Rejected</option>
+                </select>
+              </td>
+            </tr>
+            <tr>
+              <td class="id">Ipsum dolor sit amet</td>
+              <td>Rahul Sharma</td>
+              <td>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Possimus, eveniet!
+              </td>
+              <td>Approved</td>
+              <td>02-Nov-2025</td>
+              <td class="edit">
+                <select
+                  name="status"
+                  class="form-select form-select-sm d-inline-block w-auto"
+                >
+                  <option value="pending">Pending</option>
+                  <option value="approved" selected="">Approved</option>
+                  <option value="rejected">Rejected</option>
+                </select>
+              </td>
+            </tr>
+            <tr>
+              <td class="id">Ipsum dolor sit amet</td>
+              <td>Rahul Sharma</td>
+              <td>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Possimus, eveniet!
+              </td>
+              <td>Approved</td>
+              <td>02-Nov-2025</td>
+              <td class="edit">
+                <select
+                  name="status"
+                  class="form-select form-select-sm d-inline-block w-auto"
+                >
+                  <option value="pending">Pending</option>
+                  <option value="approved" selected="">Approved</option>
+                  <option value="rejected">Rejected</option>
+                </select>
+              </td>
+            </tr>
+            <tr>
+              <td class="id">Ipsum dolor sit amet</td>
+              <td>Rahul Sharma</td>
+              <td>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Possimus, eveniet!
+              </td>
+              <td>Approved</td>
+              <td>02-Nov-2025</td>
+              <td class="edit">
+                <select
+                  name="status"
+                  class="form-select form-select-sm d-inline-block w-auto"
+                >
+                  <option value="pending">Pending</option>
+                  <option value="approved" selected="">Approved</option>
+                  <option value="rejected">Rejected</option>
+                </select>
+              </td>
+            </tr>
+            <tr>
+              <td class="id">Ipsum dolor sit amet</td>
+              <td>Rahul Sharma</td>
+              <td>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Possimus, eveniet!
+              </td>
+              <td>Approved</td>
+              <td>02-Nov-2025</td>
+              <td class="edit">
+                <select
+                  name="status"
+                  class="form-select form-select-sm d-inline-block w-auto"
+                >
+                  <option value="pending">Pending</option>
+                  <option value="approved" selected="">Approved</option>
+                  <option value="rejected">Rejected</option>
+                </select>
+              </td>
+            </tr>
+          </tbody> -->
+          <div id="commentsTable"></div>
+        </table>
+        <nav aria-label="...">
+          <ul class="pagination">
+            <li class="page-item disabled">
+              <a class="page-link">Previous</a>
+            </li>
+            <li class="page-item"><a class="page-link" href="#">1</a></li>
+            <li class="page-item active">
+              <a class="page-link" href="#" aria-current="page">2</a>
+            </li>
+            <li class="page-item"><a class="page-link" href="#">3</a></li>
+            <li class="page-item">
+              <a class="page-link" href="#">Next</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- modal of Comment -->
+<div class="modal" id="commentModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="commentModalLabel">Modal title</h5>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="modal"
+          aria-label="Close"
+        ></button>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <p>Modal body text goes here.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Bootstrap CSS -->
+<!-- <link
+  href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+  rel="stylesheet"
+/> -->
+
+<!-- Bootstrap Bundle JS (includes Popper) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script
+  type="text/javascript"
+  src="https://unpkg.com/tabulator-tables@6.3.1/dist/js/tabulator.min.js"
+></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap-table@1.24.2/dist/bootstrap-table.min.js"></script>
+
+<script>
+        const tableData = <%- JSON.stringify(comments) %>
+      console.log(tableData);
+
+      // Initialize Tabulator
+      var table = new Tabulator("#commentsTable", {
+        height: "400px",
+        data: tableData,
+        layout: "fitColumns",
+        pagination: true,
+        paginationSize: 10,
+        paginationSizeSelector: [2, 10, 20, 50],
+        columns: [
+          { title: "S.No", formatter: "rownum", width: 50, hozAlign: "center", align: "center" },
+          { title: "Article", field: "article.title", headerFilter: true },
+          { title: "Content", field: "content", headerFilter: true },
+          { title: "Name", field: "name", headerFilter: true },
+          { title: "Date", field: "createdAt", headerFilter: true },
+          { title: "Status", field: "status", headerFilter: true },
+
+          {
+            title: "Actions",
+            width: 180,
+            hozAlign: "center",
+            formatter: function (cell, formatterParams, onRendered) {
+              const _id = cell.getData()._id;
+
+              return `
+              <a href="/admin/viewComment/${_id}">
+                </a>
+                  <button onclick="viewComment('${_id}')" style="background-color:green; color:white; border:none; padding:5px 10px; margin-right:5px; cursor:pointer;">
+                    View
+                  </button>
+                <button onclick="handleDelete('${_id}')"
+                        style="background-color:red; color:white; border:none; padding:5px 10px; cursor:pointer;">
+                  Delete
+                </button>
+              `;
+            }
+          }
+        ]
+      });
+
+      //view comment
+      function viewComment(id) {
+        const comment = tableData.find(comment => comment._id === id);
+        if (!comment) {
+          alert("Comment not found");
+          return;
+        }
+        const modalHtml = `<p> <b>Message: </b> ${comment.content} </p>
+     <select name="status" onchange="updateCommentStatus('${comment._id}', this.value)" class="form-select        form-select-sm d-inline-block w-auto" id="statusSelect">
+       <option value="pending" ${comment.status === 'pending' ? 'selected' : ''}>Pending</option>
+       <option value="approved" ${comment.status === 'approved' ? 'selected' : ''}>Approved</option>
+       <option value="rejected" ${comment.status === 'rejected' ? 'selected' : ''}>Rejected</option>
+     </select>
+
+
+        `;
+        const modal = new bootstrap.Modal( document.getElementById("commentModal"));
+        const commentModalLabel = document.getElementById("commentModalLabel").textContent = `Comment by ${comment.name}`;
+        const modalBody = document.getElementById("modalBody");
+        modalBody.innerHTML = modalHtml;
+        //modal.style.display = "block";
+
+        modal.show()
+      }
+      //update comment status
+     async function updateCommentStatus(id, status) {
+     await fetch(`/admin/update-comment-status/${id}`, {
+          method: "PUT",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({ status }),
+        })
+          .then(response => {
+            if (response.ok) {
+              // Reload the page or update the table data
+              window.location.reload();
+            } else {
+              alert("Failed to update comment status.");
+            }
+          })
+          .catch(error => {
+            console.error("Error updating comment status:", error);
+            alert("An error occurred while updating the comment status.");
+          });
+  }
+
+
+
+      //delete user
+      async function handleDelete(id) {
+        if (confirm("Are you sure you want to delete this comment?")) {
+           try {
+          const response = await fetch(`/admin/category/delete-comment/${id}`, {
+            method: "DELETE",
+          })
+            if (response.ok) {
+              // Redirect or reload after successful deletion
+              window.location.reload();
+            }
+            if(response.status === 400) {
+              const data = await response.json();
+              alert(data.message);
+
+            }
+            else {
+              alert("Failed to delete the category.");
+            }
+          }
+          catch(error) {
+            console.error("Error deleting user:", error);
+            alert("An error occurredd");
+          };
+        }
+      }
+</script>
+
+<%- contentFor('tabulatorCSS') %>
+<link
+  href="https://unpkg.com/tabulator-tables@6.3.1/dist/css/tabulator.min.css"
+  rel="stylesheet"
+/>
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/bootstrap-table@1.24.2/dist/bootstrap-table.min.css"
+/>
